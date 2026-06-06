@@ -1,4 +1,4 @@
-# ⚡ Qazi Jawad Zaheer
+#  Qazi Jawad Zaheer
 ### AI Engineer @ CareCloud MTBC | Specializing in Enterprise Automation & RAG Systems
 
 I am an **AI Engineer** dedicated to building the future of **Automated Healthcare**. I specialize in automating mission-critical workflows, particularly in U.S. healthcare Revenue Cycle Management (RCM), using high-accuracy AI extraction and agentic systems.
