@@ -273,6 +273,7 @@ Real-time surveillance platform detecting weapons, smoke, fire, and road pothole
 |---------------|----------|
 | 🏅 Oracle Cloud Infrastructure 2025 Certified AI Foundations Associate | Oracle |
 | 🏅 Git Training Certification | Great Learning |
+| 🏅 Prompt Engineering Essentials | Google |
 
 ---
 
@@ -287,20 +288,6 @@ Real-time surveillance platform detecting weapons, smoke, fire, and road pothole
 - Enterprise AI Architecture
 - Healthcare AI
 - Scalable RAG Systems
-
----
-
-# 📊 GitHub Analytics
-
-<div align="center">
-
-![](https://github-readme-stats.vercel.app/api?username=jawadzaheer2024&show_icons=true&theme=tokyonight&hide_border=true)
-
-![](https://github-readme-streak-stats.herokuapp.com/?user=jawadzaheer2024&theme=tokyonight&hide_border=true)
-
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=jawadzaheer2024&layout=compact&theme=tokyonight&hide_border=true)
-
-</div>
 
 ---
 
