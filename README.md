@@ -291,100 +291,112 @@ Real-time surveillance platform detecting weapons, smoke, fire, and road pothole
 
 ---
 
+---
+
 # 🌐 Connect With Me
 
-<div align="center">
-
-<a href="https://github.com/jawadzaheer2024">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-<a href="https://www.linkedin.com/in/qazijawadzaheer">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="https://qazijawadzaheer.netlify.app">
-<img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=google-chrome&logoColor=white"/>
-</a>
-
-<a href="mailto:qjawad009@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-</div>
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/jawadzaheer2024)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/qazijawadzaheer)
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=google-chrome&logoColor=white)](https://qazijawadzaheer.netlify.app)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:qjawad009@gmail.com)
 
 ---
 
-<div align="center">
+# 🏢 [Atlas Intelligence Solutions](https://atlas-intelligence-solutions.netlify.app/)
+
+**Engineering Intelligence. Powering the Future.**
+
+[![🌐 Visit Website](https://img.shields.io/badge/Visit-Atlas%20Intelligence%20Solutions-0A66C2?style=for-the-badge)](https://atlas-intelligence-solutions.netlify.app/)
+
+Atlas Intelligence Solutions is an AI engineering agency focused on building intelligent software solutions for startups, businesses, and enterprises.
+
+We specialize in transforming ideas into production-ready AI products—from strategy and research to deployment, monitoring, and continuous improvement.
+
+---
+
+## 🚀 Services
+
+| Service | Description |
+|---------|-------------|
+| 🤖 Artificial Intelligence | Custom AI solutions, intelligent automation, recommendation systems |
+| 📊 Machine Learning | Predictive analytics, forecasting, fraud detection |
+| 🧠 Deep Learning | CNNs, Transformers, Generative AI |
+| 💬 Natural Language Processing | Chatbots, Document AI, Summarization, Translation |
+| 📚 Retrieval-Augmented Generation (RAG) | Enterprise knowledge assistants powered by LLMs |
+| 👁️ Computer Vision | OCR, Object Detection, Medical Imaging |
+| 🤖 AI Chatbots & Assistants | GPT-powered conversational AI |
+| 🌐 Web Development | AI Dashboards, SaaS Platforms, Enterprise Applications |
+| 📱 Mobile Development | AI-powered Android & iOS applications |
+| ☁️ MLOps & AI Deployment | Docker, Kubernetes, MLflow, Cloud Infrastructure |
+
+---
 
 ## 🧠 AI Ecosystem
 
 | Platform | Purpose |
 |----------|---------|
-| 🤖 OpenAI | GPT Models & AI Assistants |
-| 🤗 Hugging Face | Open-Source AI Models |
-| 🔗 LangChain | LLM Orchestration |
-| 🕸️ LangGraph | Multi-Agent Workflows |
-| ⚡ Groq | High-Speed LLM Inference |
-| 🦙 Ollama | Local LLM Deployment |
-| 💎 Gemini | Google's Multimodal AI |
-| 🧩 Claude | Advanced AI Reasoning |
-| 🦙 Llama | Open Large Language Models |
+| 🤖 OpenAI | GPT-powered applications |
+| 🤗 Hugging Face | Open-source AI models |
+| 🔗 LangChain | LLM orchestration |
+| 🕸️ LangGraph | Multi-agent workflows |
+| ⚡ Groq | Ultra-fast LLM inference |
+| 🦙 Ollama | Local AI deployment |
+| 💎 Gemini | Google's multimodal AI |
+| 🧩 Claude | Advanced reasoning models |
+| 🦙 Llama | Open large language models |
 
 ---
 
 ## 📊 Machine Learning Stack
 
-<p>
-<img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white">
-<img src="https://img.shields.io/badge/XGBoost-017CEE?style=flat-square">
-<img src="https://img.shields.io/badge/LightGBM-9ACD32?style=flat-square">
-<img src="https://img.shields.io/badge/MLflow-0194E2?style=flat-square">
-<img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas">
-<img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy">
-<img src="https://img.shields.io/badge/AWS%20SageMaker-FF9900?style=flat-square&logo=amazonaws">
-</p>
+- Scikit-learn
+- XGBoost
+- LightGBM
+- MLflow
+- Pandas
+- NumPy
+- AWS SageMaker
 
 ---
 
 ## ☁️ DevOps & Cloud
 
-<p>
-<img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white">
-<img src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white">
-<img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions">
-<img src="https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx">
-<img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black">
-<img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws">
-<img src="https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure">
-<img src="https://img.shields.io/badge/Google%20Cloud-4285F4?style=flat-square&logo=googlecloud">
-</p>
+- Docker
+- Kubernetes
+- GitHub Actions
+- Nginx
+- Linux
+- AWS
+- Azure
+- Google Cloud
 
 ---
 
 ## 💼 What We Build
 
-| 🚀 Solution | Description |
-|------------|-------------|
-| 🤖 AI Agents | Intelligent autonomous agents powered by LLMs |
-| 🧠 LLM Applications | GPT, Claude, Gemini & Llama-powered software |
-| 📚 RAG Systems | Enterprise knowledge retrieval solutions |
-| 💬 AI Chatbots | Customer support and business assistants |
-| 👁️ Computer Vision | Image analysis, OCR, and object detection |
-| 📄 Document Intelligence | AI-powered document processing |
-| ⚖️ Legal AI | Intelligent legal research & assistants |
-| 🏥 Healthcare AI | Medical AI applications and diagnostics |
-| 📊 Predictive Analytics | Forecasting and data-driven insights |
-| 📈 Business Intelligence | AI dashboards and reporting systems |
-| 🌐 AI SaaS Platforms | Cloud-native AI software products |
-| 📱 AI Mobile Apps | Android & iOS AI-powered applications |
-| ⚙️ Workflow Automation | Intelligent business automation |
-| ☁️ MLOps Pipelines | Production-ready AI deployment & monitoring |
+- 🤖 AI Agents
+- 🧠 Large Language Model (LLM) Applications
+- 📚 Retrieval-Augmented Generation (RAG) Systems
+- 💬 Enterprise AI Chatbots
+- 👁️ Computer Vision Applications
+- 📄 Intelligent Document Processing
+- ⚖️ Legal AI Platforms
+- 🏥 Healthcare AI Solutions
+- 📊 Predictive Analytics Platforms
+- 📈 Business Intelligence Dashboards
+- 🌐 AI SaaS Platforms
+- 📱 AI-Powered Mobile Applications
+- ⚙️ Workflow Automation Solutions
+- ☁️ Production-Ready MLOps Pipelines
 
 ---
 
-### 💡 *"Building intelligent AI systems that solve real-world enterprise problems."*
+### 💡 Engineering Intelligence. Building the Future with AI.
 
-⭐ If you like my work, feel free to star my repositories and connect with me!
+**🌐 Website:** https://atlas-intelligence-solutions.netlify.app/
 
-</div>
+**📧 Email:** qjawad009@gmail.com
+
+**📱 Phone:** +92 324 5065733
+
+> *Let's build intelligent AI solutions that create measurable business impact.*
