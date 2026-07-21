@@ -1,21 +1,22 @@
-# 👋 Qazi Jawad Zaheer
+# 👋 Hi, I'm Qazi Jawad Zaheer
 
-### AI Engineer @ CareCloud MTBC | Generative AI • Agentic AI • Healthcare Automation • RAG Systems
+### AI Engineer @ CareCloud MTBC | Generative AI • Agentic AI • LLMs • RAG • Healthcare Automation
 
-I am an **AI Engineer** passionate about building production-grade **Generative AI** solutions that automate complex enterprise workflows. Currently, I design AI systems for **U.S. Healthcare Revenue Cycle Management (RCM)**, leveraging LLMs, RAG, and intelligent automation to improve operational efficiency and reduce manual effort.
+I am an **AI Engineer** passionate about building production-grade **Generative AI** solutions that automate complex enterprise workflows. Currently, I develop AI systems for **U.S. Healthcare Revenue Cycle Management (RCM)**, leveraging **Large Language Models (LLMs), Retrieval-Augmented Generation (RAG), AI Agents, and Intelligent Document Processing** to improve operational efficiency and reduce manual effort.
 
 ---
 
-## 📈 At a Glance
+# 📈 At a Glance
 
 - 🚀 **95%+** AI Data Extraction Accuracy in Production
 - ⚡ **80%** Reduction in Manual Data Entry for Enterprise Clients
-- 🤖 **7+** AI Systems Delivered across Healthcare, Legal & Security
-- 🎓 **BS Information Technology** (CGPA: **3.63 / 4.0**)
+- 🤖 **7+** AI Solutions Delivered across Healthcare, Legal & Security
+- 🏥 Working on Enterprise Healthcare AI Automation
+- 🎓 **Bachelor of Science in Information Technology** (CGPA: **3.63 / 4.00**)
 
 ---
 
-## 🛠 Tech Stack
+# 🛠 Tech Stack
 
 ### 🤖 AI & Generative AI
 
@@ -24,77 +25,167 @@ I am an **AI Engineer** passionate about building production-grade **Generative 
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge)
 ![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai)
 ![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=google-gemini)
-![RAG](https://img.shields.io/badge/RAG-0052CC?style=for-the-badge)
-![Agentic_AI](https://img.shields.io/badge/Agentic_AI-FF6F00?style=for-the-badge)
-![MCP](https://img.shields.io/badge/Model_Context_Protocol-000000?style=for-the-badge)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv)
 
 ### ⚙️ Backend & Infrastructure
 
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)
 
 ---
 
-## 🌟 Featured Projects
+# 🚀 Core Skills
+
+### 🤖 Artificial Intelligence
+
+- Generative AI
+- Large Language Models (LLMs)
+- Agentic AI
+- AI Agents
+- Retrieval-Augmented Generation (RAG)
+- Prompt Engineering
+- AI Automation
+- AI Evaluation (LLM Evals)
+- AI Observability
+- Multimodal AI
+- Intelligent Document Processing (IDP)
+- Natural Language Processing (NLP)
+- Deep Learning
+- Machine Learning
+- Computer Vision
+
+### 🧠 LLM Ecosystem
+
+- OpenAI API
+- Google Gemini API
+- LangChain
+- LangGraph
+- Hugging Face
+- Model Context Protocol (MCP)
+- Function Calling
+- Structured Outputs
+- Tool Calling
+- Vector Databases
+
+### 💻 Software Engineering
+
+- Python
+- FastAPI
+- Django REST Framework
+- REST APIs
+- SQL
+- PostgreSQL
+- Docker
+- Git
+- GitHub
+- Linux
+- API Integration
+- System Design
+- Object-Oriented Programming (OOP)
 
 ### 🏥 Healthcare AI
 
-- **AI Doctor with Voice + Vision**  
-  Real-time multimodal medical consultation using Speech-to-Text, Vision, and TTS. *(FastAPI • Whisper • Llama 4 • Groq)*
+- Healthcare AI
+- Healthcare Automation
+- Revenue Cycle Management (RCM)
+- Electronic Health Records (EHR)
+- Intelligent Medical Data Extraction
+- Medical Billing Automation
+- ICD-10 & CPT Coding
+- Clinical Documentation
+- HIPAA-aware AI Systems
+- Healthcare Workflow Automation
 
-- **RCM Medical Superbill Automation**  
-  AI-powered extraction and automated submission of patient data through CareCloud APIs, reducing manual entry by **80%**.
+### 📊 AI & Data Engineering
 
-- **AI Clinical Documentation Tool**  
-  Automated SOAP note generation with CPT & ICD-10 prediction across 15+ medical specialties.
+- OCR
+- Document AI
+- Semantic Search
+- AI Pipelines
+- ETL
+- Data Processing
+- Workflow Automation
+- PyTorch
+- OpenCV
+- YOLO
 
-- **FOX Data Migration Platform**  
-  Secure desktop crawler for medical record migration between Raintree and DTFOX.
+### ☁️ Cloud & DevOps
+
+- Oracle Cloud Infrastructure (OCI)
+- Azure AI Services
+- Microsoft Azure
+- Docker
+- CI/CD
+- GitHub Actions
 
 ---
 
-### ⚖️ Legal AI
+# 🌟 Featured Projects
 
-- **Adal AI – Pakistani Legal Assistant**  
-  RAG-powered legal assistant with Urdu RTL support, semantic search, and citation-based responses.
+## 🏥 Healthcare AI
 
-- **Contract Intelligence Platform**  
-  Semantic contract search and legal analysis across 1000+ legal documents using RAG.
+### 🩺 AI Doctor with Voice + Vision
+A real-time multimodal AI healthcare assistant capable of speech recognition, image understanding, and voice responses using **Whisper, Llama 4, Groq, and FastAPI**.
+
+### 📄 RCM Medical Superbill Automation
+Enterprise AI platform that extracts patient information and automatically submits medical superbills through CareCloud APIs, reducing manual work by **80%**.
+
+### 📝 AI Clinical Documentation Tool
+Generates SOAP notes and predicts ICD-10/CPT codes across **15+ medical specialties** using Gemini.
+
+### 🔄 FOX Data Migration Platform
+Secure desktop application for automated migration of medical records between Raintree and DTFOX systems.
 
 ---
 
-### 🛡️ Computer Vision
+## ⚖️ Legal AI
 
-- **Intelligent Road Security System**  
-  Real-time surveillance detecting weapons, fire, smoke, and potholes using YOLOv11 and OpenCV.
+### ⚖️ Adal AI – Pakistani Legal Assistant
+RAG-powered legal assistant supporting semantic search, Urdu RTL responses, and citation-based legal guidance.
+
+### 📚 Contract Intelligence Platform
+AI-powered semantic contract search and legal analysis across **1000+ legal documents**.
 
 ---
 
-## 💼 Professional Experience
+## 🛡️ Computer Vision
 
-### AI Engineer — CareCloud MTBC
+### 🚨 Intelligent Road Security System
+Real-time surveillance platform detecting weapons, smoke, fire, and potholes using **YOLOv11** and **OpenCV**.
 
-- Building enterprise AI solutions for U.S. Healthcare RCM
-- Production LLM applications
+---
+
+# 💼 Professional Experience
+
+## AI Engineer — CareCloud MTBC
+
+- Building enterprise AI solutions for U.S. Healthcare
+- Production-grade LLM applications
+- Healthcare workflow automation
 - Intelligent document processing
-- Workflow automation
 - AI-powered case tracking systems
+- RAG-based knowledge assistants
 
-### Data Analytics Intern — ISPR
+---
+
+## Data Analytics Intern — ISPR
 
 - Fake news detection
 - Fact-checking systems
-- Media analytics
+- Media intelligence
+- Data analytics
 
-### Machine Learning Intern — Elevvo Pathways
+---
 
-- ML pipelines
+## Machine Learning Intern — Elevvo Pathways
+
+- Machine Learning pipelines
 - Data preprocessing
-- Predictive modeling
+- Predictive analytics
+- Model optimization
 
 ---
 
@@ -107,19 +198,21 @@ I am an **AI Engineer** passionate about building production-grade **Generative 
 
 ---
 
-## 🎯 Current Interests
+# 🎯 Currently Exploring
 
-- Generative AI
 - Agentic AI
-- Retrieval-Augmented Generation (RAG)
 - Model Context Protocol (MCP)
-- AI Automation
+- AI Evaluation (LLM Evals)
+- AI Observability
+- Multi-Agent Systems
+- AI Orchestration
+- Enterprise AI Architecture
 - Healthcare AI
-- Enterprise LLM Applications
+- Scalable RAG Systems
 
 ---
 
-## 📫 Connect With Me
+# 📫 Connect With Me
 
 💼 **LinkedIn**  
 https://linkedin.com/in/qazijawadzaheer
@@ -132,4 +225,4 @@ qjawad009@gmail.com
 
 ---
 
-> *"Building intelligent systems that solve real-world problems at enterprise scale."*
+> **"Building intelligent AI systems that solve real-world enterprise problems."**
