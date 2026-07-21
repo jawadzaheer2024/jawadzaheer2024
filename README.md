@@ -317,6 +317,170 @@ Real-time surveillance platform detecting weapons, smoke, fire, and road pothole
 
 <div align="center">
 
+---
+
+---
+
+# 🏢 Atlas Intelligence Solutions
+
+<p align="center">
+  <b>Engineering Intelligence, Powering the Future.</b>
+</p>
+
+Atlas Intelligence Solutions is an AI engineering agency focused on designing, developing, and deploying intelligent software solutions for startups, businesses, and enterprises.
+
+We provide end-to-end AI consulting, machine learning solutions, full-stack development, and production-ready AI systems that solve real business problems.
+
+### 🚀 Our Core Services
+
+| Service | Description |
+|---------|-------------|
+| 🤖 Artificial Intelligence | Custom AI solutions, automation, recommendation systems, and intelligent workflows |
+| 📊 Machine Learning | Predictive analytics, forecasting, fraud detection, customer segmentation |
+| 🧠 Deep Learning | CNNs, RNNs, Transformers, Generative AI, Neural Networks |
+| 💬 Natural Language Processing | Chatbots, Document AI, Summarization, Sentiment Analysis, RAG Systems |
+| 👁️ Computer Vision | Object Detection, OCR, Medical Imaging, Face Recognition |
+| 📚 RAG Systems | Enterprise Search, Knowledge Bases, AI Assistants |
+| 🤖 AI Chatbots | GPT-powered Assistants, Customer Support Bots, Internal AI Agents |
+| 🌐 Web Development | AI Dashboards, SaaS Platforms, Enterprise Applications |
+| 📱 Mobile Development | AI-powered Android & iOS Applications |
+| ☁️ AI Deployment & MLOps | Docker, Kubernetes, MLflow, FastAPI, CI/CD, Cloud Deployment |
+
+---
+
+## 🛠️ Technology Stack
+
+### Artificial Intelligence
+
+<p>
+<img src="https://skillicons.dev/icons?i=python,tensorflow,pytorch,opencv,fastapi" />
+</p>
+
+**AI & LLM Ecosystem**
+
+- OpenAI
+- Hugging Face
+- LangChain
+- LangGraph
+- Groq
+- Ollama
+- Llama
+- Gemini
+- Claude
+
+---
+
+### Machine Learning & Data Science
+
+- Scikit-learn
+- XGBoost
+- LightGBM
+- Pandas
+- NumPy
+- MLflow
+- AWS SageMaker
+
+---
+
+### Full Stack Development
+
+- React
+- Next.js
+- Node.js
+- FastAPI
+- Django
+- Flask
+- PostgreSQL
+- MongoDB
+- Firebase
+
+---
+
+### Cloud & DevOps
+
+- Docker
+- Kubernetes
+- GitHub Actions
+- Nginx
+- Linux
+- AWS
+- Azure
+- Google Cloud
+
+---
+
+## 💼 What We Build
+
+✔️ AI SaaS Platforms
+
+✔️ Custom AI Agents
+
+✔️ Enterprise Chatbots
+
+✔️ Retrieval-Augmented Generation (RAG)
+
+✔️ Document Intelligence Systems
+
+✔️ Healthcare AI
+
+✔️ Legal AI
+
+✔️ AI Dashboards
+
+✔️ Computer Vision Applications
+
+✔️ Recommendation Systems
+
+✔️ Predictive Analytics Platforms
+
+✔️ End-to-End ML Pipelines
+
+---
+
+## 📈 Development Lifecycle
+
+```text
+Discovery
+    │
+    ▼
+Requirements Gathering
+    │
+    ▼
+Solution Architecture
+    │
+    ▼
+AI Model Development
+    │
+    ▼
+Backend Development
+    │
+    ▼
+Frontend Development
+    │
+    ▼
+Testing & Validation
+    │
+    ▼
+Deployment
+    │
+    ▼
+Monitoring & Continuous Improvement
+```
+
+---
+
+## 🤝 Let's Build Together
+
+Whether you're a startup validating an idea or an enterprise scaling AI across your organization, Atlas Intelligence Solutions can help transform your vision into production-ready software.
+
+📧 **Email:** qjawad009@gmail.com
+
+📱 **Phone:** +92 324 5065733
+
+💼 **Services:** AI • ML • NLP • Computer Vision • RAG • Full-Stack Development • MLOps • Cloud Deployment
+
+> **Building intelligent systems that create measurable business impact.**
+
 ### 💡 *"Building intelligent AI systems that solve real-world enterprise problems."*
 
 ⭐ If you like my work, feel free to star my repositories and connect with me!
