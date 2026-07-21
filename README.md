@@ -1,3 +1,9 @@
+<p align="center">
+  <img src="banner linkedin.png" alt="Profile Banner" width="100%">
+</p>
+
+---
+
 <div align="center">
 
 # 👋 Hi, I'm Qazi Jawad Zaheer
@@ -24,12 +30,6 @@ Building production-grade AI systems that automate enterprise workflows, with a 
 <img src="https://komarev.com/ghpvc/?username=jawadzaheer2024&style=for-the-badge&color=blue" />
 
 </div>
-
----
-
-<p align="center">
-  <img src="banner linkedin.png" alt="Profile Banner" width="100%">
-</p>
 
 ---
 
