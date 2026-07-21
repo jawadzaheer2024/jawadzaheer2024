@@ -27,6 +27,12 @@ Building production-grade AI systems that automate enterprise workflows, with a 
 
 ---
 
+<p align="center">
+  <img src="banner linkedin.png" alt="Profile Banner" width="100%">
+</p>
+
+---
+
 # 🚀 About Me
 
 I am an **AI Engineer** passionate about building **production-ready AI applications** that solve real-world enterprise problems.
