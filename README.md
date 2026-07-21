@@ -317,155 +317,71 @@ Real-time surveillance platform detecting weapons, smoke, fire, and road pothole
 
 <div align="center">
 
----
+## 🧠 AI Ecosystem
+
+| Platform | Purpose |
+|----------|---------|
+| 🤖 OpenAI | GPT Models & AI Assistants |
+| 🤗 Hugging Face | Open-Source AI Models |
+| 🔗 LangChain | LLM Orchestration |
+| 🕸️ LangGraph | Multi-Agent Workflows |
+| ⚡ Groq | High-Speed LLM Inference |
+| 🦙 Ollama | Local LLM Deployment |
+| 💎 Gemini | Google's Multimodal AI |
+| 🧩 Claude | Advanced AI Reasoning |
+| 🦙 Llama | Open Large Language Models |
 
 ---
 
-# 🏢 <a href="https://atlas-intelligence-solutions.netlify.app/">Atlas Intelligence Solutions</a>
-
-<p align="center">
-  <b>Engineering Intelligence, Powering the Future.</b>
-</p>
-
-<p align="center">
-  <a href="https://atlas-intelligence-solutions.netlify.app/">
-    <img src="https://img.shields.io/badge/🌐%20Visit-Atlas%20Intelligence%20Solutions-0A66C2?style=for-the-badge" alt="Atlas Intelligence Solutions"/>
-  </a>
-</p>
-
-Atlas Intelligence Solutions is an AI engineering agency specializing in designing, developing, and deploying intelligent software solutions for startups, businesses, and enterprises.
-
-We provide end-to-end AI consulting, machine learning solutions, enterprise software development, and production-ready AI systems that solve real-world business challenges.
-
----
-
-## 🚀 Our Services
-
-| Service | Description |
-|---------|-------------|
-| 🤖 Artificial Intelligence | Custom AI solutions, intelligent automation, recommendation systems, and AI strategy |
-| 📊 Machine Learning | Predictive analytics, fraud detection, forecasting, and customer segmentation |
-| 🧠 Deep Learning | CNNs, Transformers, Generative AI, and neural network solutions |
-| 💬 Natural Language Processing | Chatbots, Document AI, Summarization, Translation, RAG Systems |
-| 👁️ Computer Vision | Object Detection, OCR, Medical Imaging, Face Recognition |
-| 📚 Retrieval-Augmented Generation (RAG) | Enterprise knowledge assistants powered by LLMs |
-| 🤖 AI Chatbots & Assistants | GPT-powered assistants, customer support bots, AI agents |
-| 🌐 Web Development | AI Dashboards, SaaS Platforms, Enterprise Web Applications |
-| 📱 Mobile App Development | Cross-platform AI-enabled Android & iOS applications |
-| ☁️ AI Deployment & MLOps | Docker, Kubernetes, MLflow, FastAPI, CI/CD, Cloud Deployment |
-
----
-
-## 🛠️ Technology Stack
-
-### 🤖 Artificial Intelligence
+## 📊 Machine Learning Stack
 
 <p>
-<img src="https://skillicons.dev/icons?i=python,tensorflow,pytorch,opencv,fastapi,docker,kubernetes,react,nextjs,nodejs,postgres,mongodb,firebase,aws" />
+<img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white">
+<img src="https://img.shields.io/badge/XGBoost-017CEE?style=flat-square">
+<img src="https://img.shields.io/badge/LightGBM-9ACD32?style=flat-square">
+<img src="https://img.shields.io/badge/MLflow-0194E2?style=flat-square">
+<img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas">
+<img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy">
+<img src="https://img.shields.io/badge/AWS%20SageMaker-FF9900?style=flat-square&logo=amazonaws">
 </p>
 
-### 🧠 AI Ecosystem
+---
 
-- OpenAI
-- Hugging Face
-- LangChain
-- LangGraph
-- Groq
-- Ollama
-- Gemini
-- Claude
-- Llama
+## ☁️ DevOps & Cloud
 
-### 📊 Machine Learning
-
-- Scikit-learn
-- XGBoost
-- LightGBM
-- MLflow
-- Pandas
-- NumPy
-- AWS SageMaker
-
-### ☁️ DevOps & Cloud
-
-- Docker
-- Kubernetes
-- GitHub Actions
-- Nginx
-- Linux
-- AWS
-- Azure
-- Google Cloud
+<p>
+<img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white">
+<img src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white">
+<img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions">
+<img src="https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx">
+<img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black">
+<img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws">
+<img src="https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure">
+<img src="https://img.shields.io/badge/Google%20Cloud-4285F4?style=flat-square&logo=googlecloud">
+</p>
 
 ---
 
 ## 💼 What We Build
 
-- 🤖 AI Agents
-- 🧠 Large Language Model (LLM) Applications
-- 📚 Retrieval-Augmented Generation (RAG) Systems
-- 💬 Enterprise AI Chatbots
-- 👁️ Computer Vision Applications
-- 📄 Intelligent Document Processing
-- ⚖️ Legal AI Platforms
-- 🏥 Healthcare AI Solutions
-- 📊 Predictive Analytics Platforms
-- 📈 Business Intelligence Dashboards
-- 🌐 AI SaaS Platforms
-- 📱 AI-Powered Mobile Applications
-- ⚙️ Workflow Automation Solutions
-- ☁️ Production-Ready MLOps Pipelines
+| 🚀 Solution | Description |
+|------------|-------------|
+| 🤖 AI Agents | Intelligent autonomous agents powered by LLMs |
+| 🧠 LLM Applications | GPT, Claude, Gemini & Llama-powered software |
+| 📚 RAG Systems | Enterprise knowledge retrieval solutions |
+| 💬 AI Chatbots | Customer support and business assistants |
+| 👁️ Computer Vision | Image analysis, OCR, and object detection |
+| 📄 Document Intelligence | AI-powered document processing |
+| ⚖️ Legal AI | Intelligent legal research & assistants |
+| 🏥 Healthcare AI | Medical AI applications and diagnostics |
+| 📊 Predictive Analytics | Forecasting and data-driven insights |
+| 📈 Business Intelligence | AI dashboards and reporting systems |
+| 🌐 AI SaaS Platforms | Cloud-native AI software products |
+| 📱 AI Mobile Apps | Android & iOS AI-powered applications |
+| ⚙️ Workflow Automation | Intelligent business automation |
+| ☁️ MLOps Pipelines | Production-ready AI deployment & monitoring |
 
 ---
-
-## 🔄 Development Lifecycle
-
-```text
-Discovery
-     │
-     ▼
-Requirement Analysis
-     │
-     ▼
-Solution Architecture
-     │
-     ▼
-AI Research & Prototyping
-     │
-     ▼
-Model Development
-     │
-     ▼
-Backend Development
-     │
-     ▼
-Frontend Development
-     │
-     ▼
-Testing & Validation
-     │
-     ▼
-Deployment & MLOps
-     │
-     ▼
-Monitoring & Continuous Improvement
-```
-
----
-
-## 🤝 Let's Build Something Extraordinary
-
-Whether you're a startup validating an idea or an enterprise scaling AI across your organization, **Atlas Intelligence Solutions** can help transform your vision into production-ready software.
-
-🌐 **Website:** https://atlas-intelligence-solutions.netlify.app/
-
-📧 **Email:** **qjawad009@gmail.com**
-
-📱 **Phone:** **+92 324 5065733**
-
-💼 **Services:** Artificial Intelligence • Machine Learning • Deep Learning • NLP • Computer Vision • RAG • AI Chatbots • Web Development • Mobile Apps • MLOps • Cloud Deployment
-
-> **Engineering intelligence. Building the future with AI.**
 
 ### 💡 *"Building intelligent AI systems that solve real-world enterprise problems."*
 
