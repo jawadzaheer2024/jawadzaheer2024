@@ -1,5 +1,6 @@
+
 <p align="center">
-  <img src="banner linkedin.png" alt="Profile Banner" width="100%">
+  <img src="vercel%20banner.png" alt="Profile Banner" width="100%">
 </p>
 
 ---
@@ -19,8 +20,8 @@ Building production-grade AI systems that automate enterprise workflows, with a 
   <a href="https://www.linkedin.com/in/qazijawadzaheer">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
-  <a href="https://qazijawadzaheer.netlify.app">
-    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=google-chrome&logoColor=white"/>
+  <a href="https://qazijawadzaheer.vercel.app">
+    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white"/>
   </a>
   <a href="mailto:qjawad009@gmail.com">
     <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
@@ -303,16 +304,16 @@ Real-time surveillance platform detecting weapons, smoke, fire, and road pothole
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/jawadzaheer2024)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/qazijawadzaheer)
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=google-chrome&logoColor=white)](https://qazijawadzaheer.netlify.app)
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://qazijawadzaheer.vercel.app)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:qjawad009@gmail.com)
 
 ---
 
-# 🏢 [Atlas Intelligence Solutions](https://atlas-intelligence-solutions.netlify.app/)
+# 🏢 [Atlas Intelligence Solutions](https://atlas-intelligence-solutions.vercel.app/)
 
 **Engineering Intelligence. Powering the Future.**
 
-[![🌐 Visit Website](https://img.shields.io/badge/Visit-Atlas%20Intelligence%20Solutions-0A66C2?style=for-the-badge)](https://atlas-intelligence-solutions.netlify.app/)
+[![🌐 Visit Website](https://img.shields.io/badge/Visit-Atlas%20Intelligence%20Solutions-0A66C2?style=for-the-badge)](https://atlas-intelligence-solutions.vercel.app/)
 
 Atlas Intelligence Solutions is an AI engineering agency focused on building intelligent software solutions for startups, businesses, and enterprises.
 
@@ -399,7 +400,7 @@ We specialize in transforming ideas into production-ready AI products—from str
 
 ### 💡 Engineering Intelligence. Building the Future with AI.
 
-**🌐 Website:** https://atlas-intelligence-solutions.netlify.app/
+**🌐 Website:** https://atlas-intelligence-solutions.vercel.app/
 
 **📧 Email:** qjawad009@gmail.com
 
